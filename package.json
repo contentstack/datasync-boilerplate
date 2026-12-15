@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "eslint": "^8.57.1",
-    "rimraf": "^4.4.1"
+    "rimraf": "^6.1.5"
   },
   "repository": {
     "type": "git",
